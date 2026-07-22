@@ -1,2 +1,18 @@
-# aspt_tochigi
-Data and R code for long-term ASPT prediction in Tochigi rivers
+# 栃木県内河川における底生動物の平均スコアの推定
+本リポジトリでは、栃木県内河川の環境基準点を対象として、1971～2023年の年別平均スコアを推定するために使用した重回帰モデルおよびデータを公開しています。
+
+## ファイル
+- `model/best_model.rds`  
+  平均スコアの推定に使用した重回帰モデル。Rにモデルを読み込む用のファイル。
+
+- `R/Predict_ASPT_v1.R`  
+  平均スコアを推定するためのRスクリプト。
+
+- `data/260722_model_input_data.csv`  
+  平均スコアの推定に使用する説明変数等をまとめたファイル。推定されたASPT値についても追加済。
+
+- `data/260722_site_information.csv`  
+  解析対象地点に関する情報（経緯度、河川名、地点名等）。
+
+- `data/260722_ASPT_Tochigi_data.xlsx`  
+  各csvファイルとそれぞれファイルの説明。
